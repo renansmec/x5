@@ -338,9 +338,18 @@ const App: React.FC = () => {
             <button onClick={() => setView('ranking')} className={`px-4 sm:px-6 py-2 rounded-lg font-bold transition-all text-xs sm:text-sm whitespace-nowrap ${view === 'ranking' ? 'bg-purple-600 text-white shadow-lg' : 'text-slate-400 hover:text-slate-200'}`}>Ranking</button>
             <button onClick={() => setView('history')} className={`px-4 sm:px-6 py-2 rounded-lg font-bold transition-all text-xs sm:text-sm whitespace-nowrap ${view === 'history' ? 'bg-purple-600 text-white shadow-lg' : 'text-slate-400 hover:text-slate-200'}`}>Histórico</button>
             <button onClick={() => setView('balancer')} className={`px-4 sm:px-6 py-2 rounded-lg font-bold transition-all text-xs sm:text-sm whitespace-nowrap ${view === 'balancer' ? 'bg-purple-600 text-white shadow-lg' : 'text-slate-400 hover:text-slate-200'}`}>Sortear times</button>
-            <a href="http://187.103.16.34" target="_blank" rel="noopener noreferrer" className="px-4 sm:px-6 py-2 rounded-lg font-bold transition-all text-xs sm:text-sm whitespace-nowrap text-slate-400 hover:text-slate-200 hover:bg-slate-700/50 flex items-center gap-1">
-              Skins <span className="text-[10px]">↗</span>
+            <a 
+              href="https://x5-gilt.vercel.app/" 
+               
+              rel="noopener noreferrer" 
+              className="px-3.5 sm:px-5 py-2 rounded-lg font-bold transition-all text-xs sm:text-sm whitespace-nowrap text-slate-400 hover:text-slate-200 hover:bg-slate-700/50 flex items-center gap-1"
+            >
+              Voltar à tabela x5 <span className="text-[10px]">↗</span>
             </a>
+            <button 
+              onClick={() => { setView('admin'); setSelectedMatchId(null); }} 
+              className={`px-3.5 sm:px-5 py-2 rounded-lg font-bold transition-all text-xs sm:text-sm whitespace-nowrap flex items-center gap-1.5 ${view === 'admin' ? 'bg-purple-600 text-white shadow-lg' : 'text-slate-400 hover:text-slate-200'}`}
+            >
             <button onClick={() => setView('admin')} className={`px-4 sm:px-6 py-2 rounded-lg font-bold transition-all text-xs sm:text-sm whitespace-nowrap ${view === 'admin' ? 'bg-purple-600 text-white shadow-lg' : 'text-slate-400 hover:text-slate-200'}`}>Admin</button>
 
           </nav>
